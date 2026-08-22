@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>a little piece of sky ✨</title>
+    <link
+    rel="icon"
+    href="data:image/svg+xml,
+    <svg xmlns='http://www.w3.org/2000/svg'
+         viewBox='0 0 100 100'>
+        <text y='.9em' font-size='90'>✨</text>
+    </svg>"
+>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================= -->
+    <!--        NIGHT SKY          -->
+    <!-- ========================= -->
+
+    <div class="sky">
+
+
+        <!-- Background stars -->
+
+        <div class="stars"></div>
+
+
+
+        <!-- ========================= -->
+        <!--       OPENING SCREEN      -->
+        <!-- ========================= -->
+
+        <div class="welcome">
+
+            <p class="small-text">
+                A little piece of the sky...
+            </p>
+
+            <h1>
+                Ashi & Niku
+            </h1>
+
+            <p class="date">
+                August 22
+            </p>
+
+            <button onclick="startJourney()">
+                Enter the Sky ✨
+            </button>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!--       ASHI'S STAR         -->
+        <!-- ========================= -->
+
+        <div
+            class="special-star star-ashi"
+            onclick="showMessage('ashi')">
+
+            <span>Ashi</span>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!--       NIKU'S STAR         -->
+        <!-- ========================= -->
+
+        <div
+            class="special-star star-niku"
+            onclick="showMessage('niku')">
+
+            <span>Niku</span>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!--      CONSTELLATION        -->
+        <!-- ========================= -->
+
+        <div class="constellation-stars">
+
+            <div class="constellation-dot dot-1"></div>
+
+            <div class="constellation-dot dot-2"></div>
+
+            <div class="constellation-dot dot-3"></div>
+
+
+            <div class="constellation-line-extra line-1"></div>
+
+            <div class="constellation-line-extra line-2"></div>
+
+            <div class="constellation-line-extra line-3"></div>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!--       MESSAGE POPUP       -->
+        <!-- ========================= -->
+
+        <div
+            class="message-box"
+            id="messageBox">
+
+            <button
+                class="close-button"
+                onclick="closeMessage()">
+
+                ×
+
+            </button>
+
+            <div id="messageContent"></div>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!--   CONSTELLATION MESSAGE   -->
+        <!-- ========================= -->
+
+        <div class="constellation-message">
+
+            <p class="final-line">
+                Some bonds don't disappear.
+            </p>
+
+            <h2>
+                They simply become part of the sky.
+            </h2>
+
+            <div class="final-names">
+                Ashi ✦ Niku
+            </div>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!--      BIRTHDAY REVEAL      -->
+        <!-- ========================= -->
+
+        <div
+            id="birthdayReveal"
+            class="birthday-reveal">
+
+            <div class="birthday-stars">
+                ✦ ✧ ✦
+            </div>
+
+            <div class="birthday-date">
+                AUGUST 22
+            </div>
+
+            <h1>
+                Happy Birthday,<br>
+                Ashi & Niku
+            </h1>
+
+            <p class="birthday-text">
+
+                Two little fairies, two beautiful souls,
+                and a happiness that will always remain
+                somewhere in the stars.
+
+            </p>
+
+            <div class="birthday-lights">
+
+                <div class="light">
+                    ✦
+                </div>
+
+                <div class="light">
+                    ✦
+                </div>
+
+            </div>
+
+            <button
+                class="read-letter"
+                onclick="openLetter()">
+
+                A letter for you ✨
+
+            </button>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!--       LETTER SCREEN       -->
+        <!-- ========================= -->
+
+        <div
+            id="letterScreen"
+            class="letter-screen">
+
+
+            <div class="letter">
+
+
+                <div class="letter-date">
+                    AUGUST 22, 2026
+                </div>
+
+
+                <h2>
+                    A Letter From Two Little Fairies ✨
+                </h2>
+
+
+                <div class="fairy-names">
+                    Ashi & Niku
+                </div>
+
+
+                <!-- ========================= -->
+                <!--       LETTER CONTENT      -->
+                <!-- ========================= -->
+
+                <div class="letter-content">
+
+
+                    <p>
+
+                        Hello... this is a message from
+                        two little fairies who look so
+                        beautiful that no one recognizes us.
+
+                        But we miss the world we used to be with —
+                        a person we used to be with.
+
+                        Aapko pata hi hoga,
+                        jiske saath itni memories hain.
+
+                        We both miss you a lot.
+
+                        We miss how we used to play and be happy,
+                        like we were each other's happiness.
+
+                    </p>
+
+
+                    <p>
+
+                        But now you have a new world,
+                        where you have people who love you
+                        and care about you.
+
+                        A love you were wondering for,
+                        a beautiful place you were looking for.
+
+                        It will be even more beautiful
+                        in the future.
+
+                    </p>
+
+
+                    <p>
+
+                        We know we are sending our wishes
+                        from the sky.
+
+                        Always be a happy person,
+                        our favourite person.
+
+                        We really hope to see you happy,
+                        so we can be relieved. ✨
+
+                    </p>
+
+
+                </div>
+
+
+
+                <!-- ========================= -->
+                <!--       CLOSE LETTER        -->
+                <!-- ========================= -->
+
+                <button
+                    class="close-letter"
+                    onclick="closeLetter()">
+
+                    Look at the stars ✨
+
+                </button>
+
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- ========================= -->
+    <!--       JAVASCRIPT          -->
+    <!-- ========================= -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
